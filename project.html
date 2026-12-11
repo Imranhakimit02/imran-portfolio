@@ -151,17 +151,18 @@
         <figcaption>FlowDesk / Request portal. Captured from the application.</figcaption>
       </figure>
       <p class="tags">Leader Energy / PHP / MySQL / JavaScript</p>
-      <p>An employee request portal for all departments, with configurable forms, multi-step approvals, staff assignment, and ticket tracking.</p>
+      <p>I developed FlowDesk to replace a rigid, IT-only ticketing process with a request portal that can serve every department. It lets administrators configure request categories and approval routes instead of relying on approvers fixed in source code.</p>
       <h3>The challenge</h3>
-      <p>Each department can define the fields and approval steps its requests require. Employees need a consistent way to track their requests after submission.</p>
+      <p>The previous ticket system was designed around IT requests. Other departments needed a way to submit and manage their own requests, while approval assignments were hardcoded and required a developer to change.</p>
       <h3>What I built</h3>
       <ul>
-        <li>Designed a relational model for request categories, configurable approval steps, and ticket history.</li>
-        <li>Built JavaScript forms that load category-specific fields from a PHP endpoint as JSON.</li>
-        <li>Implemented department routing, file attachments, staff assignment after approval, and ticket status tracking.</li>
+        <li>Extended the portal around configurable request categories so administrators can set up forms for different departments.</li>
+        <li>Moved approver assignment and approval-level routing from fixed source-code rules into administrator-managed configuration.</li>
+        <li>Built a PHP and MySQL-backed workflow with JavaScript forms that load category-specific fields from an endpoint.</li>
+        <li>Connected request submission with approval, department routing, staff assignment, attachments, and ticket status tracking.</li>
       </ul>
       <h3>The result</h3>
-      <p>Employees can submit and track tickets, department heads can review them, and assigned staff can record completion or reassignment comments.</p>
+      <p>Administrators can configure request and approval flows for departments beyond IT. Employees can submit and track requests, while approvers and assigned staff handle them through the configured workflow.</p>
       <p class="note">Local setup requires a compatible database schema and sample data, which are pending for the source release.</p>
     </dialog>
     <dialog id="case-process" aria-labelledby="title-process">
@@ -176,17 +177,18 @@
         <figcaption>ProcessFlow / Workspace sign-in. Captured from the application.</figcaption>
       </figure>
       <p class="tags">Leader Energy / PHP / MySQL / JavaScript</p>
-      <p>A role-based workspace for technical and commercial project requests, department handoffs, and deliverable tracking.</p>
+      <p>I built ProcessFlow to give the Business Development team one place to track work, decisions, and supporting details. Its HOD and staff approval workflow keeps requests moving through the relevant review steps.</p>
       <h3>The challenge</h3>
-      <p>Project requests, approvals, ownership, and progress need to remain visible across departmental handoffs.</p>
+      <p>Business Development work involves requests, reviews, handoffs, and supporting information. When those details are spread across separate records and conversations, it is harder to see the full history and current status of an item.</p>
       <h3>What I built</h3>
       <ul>
-        <li>Built a shared sign-in that routes users to workspaces according to their department and configured permissions.</li>
-        <li>Built configurable approval rules and department routes for request review, assignments, and final approval.</li>
-        <li>Implemented department chat, deliverable uploads, approval and activity history, and date filters for project monitoring.</li>
+        <li>Created a role-based workspace for tracking Business Development work and its related details in one system.</li>
+        <li>Implemented HOD and staff review steps so requests follow an approval workflow.</li>
+        <li>Added ownership and progress tracking to help users follow work through review and handoff.</li>
+        <li>Kept supporting information and workflow history with the work record for easier reference.</li>
       </ul>
       <h3>The result</h3>
-      <p>Requesters can follow project status, department leads can coordinate handoffs, and staff can submit deliverables from their assigned workspaces.</p>
+      <p>The Business Development team can refer to one system for work details and approval progress. HODs and staff can review items through their workflow, and users have a shared record to follow as work moves forward.</p>
       <p class="note">A standalone demo requires a sample database and demo accounts, which are pending.</p>
     </dialog>
     <dialog id="case-ar" aria-labelledby="title-ar">
